@@ -13,8 +13,14 @@ _(pending links)_
 * Referencias.
 
 ## Colaboradores
-[**Fabián Castro Blanco**](https://github.com/fabiancastrob) ![](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/blob/master/GitHub-Mark-32px.png)
+**Fabián Castro Blanco**
 
-[**Vinicio Rodríguez Salas**](https://github.com/viniciors12) ![](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/blob/master/GitHub-Mark-32px.png) 
+[![alt text](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/blob/master/GitHub-Mark-32px.png)](https://github.com/fabiancastrob) [![alt text](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/blob/master/ga%20linkedin%20ico.png)](https://www.linkedin.com/in/fjcb/)  
 
-[**Christian Sánchez Salas**](https://github.com/csanchezsalas) ![](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/blob/master/GitHub-Mark-32px.png)
+**Vinicio Rodríguez Salas** 
+
+[![alt text](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/blob/master/GitHub-Mark-32px.png)](https://github.com/viniciors12) [![alt text](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/blob/master/ga%20linkedin%20ico.png)](https://www.linkedin.com/in/viniciors/)  
+
+**Christian Sánchez Salas** 
+
+[![alt text](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/blob/master/GitHub-Mark-32px.png)](https://github.com/csanchezsalas) [![alt text](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/blob/master/ga%20linkedin%20ico.png)](https://www.linkedin.com/in/csanchezsalas/)
