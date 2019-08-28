@@ -2,4 +2,3 @@
 
 **IGRP:** Este al igual que OSPF funciona perfectamente en sistemas autónomos extensos y en la web hay una extensa discusión de cuál de los dos es mejor y más eficiente, y aunque los dos tengan sus ventajas y desventajas hay algo que los diferencia bastante, el IGRP es propiedad de cisco por lo que se restringe mucho más su uso, a diferencia de OSPF que es más open source.
 
-![Trabaja por vecinos](https://www.cisco.com/c/dam/en/us/support/docs/ip/enhanced-interior-gateway-routing-protocol-eigrp/13677-19a.gif)
