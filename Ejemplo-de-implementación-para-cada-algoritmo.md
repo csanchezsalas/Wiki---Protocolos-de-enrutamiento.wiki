@@ -6,4 +6,6 @@
 
 ![Trabaja por vecinos](https://www.cisco.com/c/dam/en/us/support/docs/ip/enhanced-interior-gateway-routing-protocol-eigrp/13677-19a.gif)
 
+En la imagen anterior el algoritmo para llegar del router E al A, elige la ruta ECA al ser la que tiene el menor peso.
+
 [👈 **Atrás**](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Fortalezas-de-los-algoritmos) &nbsp; &nbsp; &nbsp; [**Adelante** 👉 ](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Posibles-usos-para-cada-protocolo)
