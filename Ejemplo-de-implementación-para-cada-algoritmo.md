@@ -5,3 +5,5 @@
 **IGRP:** A diferencia del protocolo anterior, IGRP funciona más como un árbol donde puede realizar hasta 255 saltos de router, este protocolo es capaz de distinguir entre los diferentes tipos de medios de conexión y los costes asociados a cada uno de ellos y siempre intenta buscar el camino que signifique el menor costo.
 
 ![Trabaja por vecinos](https://www.cisco.com/c/dam/en/us/support/docs/ip/enhanced-interior-gateway-routing-protocol-eigrp/13677-19a.gif)
+
+[👈 **Atrás**](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Fortalezas-de-los-algoritmos) &nbsp; &nbsp; &nbsp; [**Adelante** 👉 ](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Posibles-usos-para-cada-protocolo)
