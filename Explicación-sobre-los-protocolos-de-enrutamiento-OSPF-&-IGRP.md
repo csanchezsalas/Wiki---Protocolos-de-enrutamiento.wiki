@@ -38,3 +38,5 @@ IGRP es un protocolo que permite [gateways](https://todo-redes.com/equipos-de-re
 * Confiabilidad: Cuantifica el margen de error, la fracción de paquetes que llegarán a su destino sin daños.
 
 El siguiente [video](https://www.youtube.com/watch?v=QyymlFWDEgM) explica a detalle el funcionamiento del algoritmo EIGRP el cual, como se mencionó anteriormente, consiste en una clase mejorada del protocolo IGRP.
+
+[👈 **Atrás**](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Vocabulario-auxiliar-(marco-contextual)) &nbsp; &nbsp; &nbsp; [**Adelante** 👉](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Fortalezas-de-los-algoritmos)
