@@ -48,4 +48,4 @@ Es la tabla que almacena las mejores rutas.
 * ### Métrica
 Los protocolos de enrutamiento dinámico generalmente usan métricas para crear y actualizar las tablas de enrutamiento. La métrica es un valor cuantitativo que se usa para medir la distancia hacia una ruta específica.
 
-[👈 **Atrás**](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Vocabulario-auxiliar-(marco-contextual)) [**Adelante** 👉 ](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Explicaci%C3%B3n-sobre-los-protocolos-de-enrutamiento-OSPF-&-IGRP)
+[**Adelante** 👉 ](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Explicaci%C3%B3n-sobre-los-protocolos-de-enrutamiento-OSPF-&-IGRP)
