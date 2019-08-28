@@ -23,3 +23,5 @@ Las interfaces que soporta el protocolo OSPF son:
 * Cuenta de saltos (Hop Count): 100
 * Máscaras de Subnet fijas
 * Balance de carga por medio de 6 Equal or [Unequal Cost Paths](https://blog.ine.com/2009/05/01/understanding-unequal-cost-load-balancing) 
+
+[👈 **Atrás**](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Explicaci%C3%B3n-sobre-los-protocolos-de-enrutamiento-OSPF-&-IGRP) &nbsp; &nbsp; &nbsp; [**Adelante** 👉](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Ejemplo-de-implementaci%C3%B3n-para-cada-algoritmo)
