@@ -3,4 +3,6 @@
 * CCNA. (s.f.). Routing protocols. Obtenido de https://study-ccna.com/routing-protocols/
 * Joe. (s.f.). Network Routing Protocols. Obtenido de https://www.routerfreak.com/understanding-network-routing-protocols/
 * Wimax. (s.f.). Routing Protocols Types. Obtenido de http://freewimaxinfo.com/routing-protocol-types.html
-
+* Saura Sharma. (2016). Open Shortest Path First (OSPF) protocol States. 2019, de GeeksForGeeks Sitio web: https://www.geeksforgeeks.org/open-shortest-path-first-ospf-protocol-states/
+* David Davis. (2016). What you need to know about OSPF. 2019, de Tech Republic Sitio web: https://www.techrepublic.com/article/cisco-administration-101-what-you-need-to-know-about-ospf/
+* Firewall. (2018). INTERIOR GATEWAY PROTOCOL - IGRP. 2019, de Firewall.cx Sitio web: http://www.firewall.cx/networking-topics/routing/routing-protocols/187-routing-protocol-igrp.html
