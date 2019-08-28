@@ -1,2 +1,7 @@
 ### Tabla de Contenidos
-**indicar aquí la tabla de contenidos**
+* [Home](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki)
+* [Explicación sobre los protocolos de enrutamiento OSPF & IGRP](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Explicaci%C3%B3n-sobre-los-protocolos-de-enrutamiento-OSPF-&-IGRP)
+* [Fortalezas de los algoritmos](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Fortalezas-de-los-algoritmos)
+* Ejemplo de implementación para cada algoritmo.
+* [Posibles usos para cada protocolo](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Posibles-usos-para-cada-protocolo)
+* Ejemplo en Packet Tracer de cada algoritmo.
