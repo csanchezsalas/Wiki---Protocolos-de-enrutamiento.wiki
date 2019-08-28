@@ -9,7 +9,7 @@ Es el que define el esquema de comunicación entre los routers, permitiendo que 
 * ### Enrutamiento dinámico
 Es un tipo de enrutamiento donde se utilizan protocolos para la administración del ruteo de paquetes de manera rápida y eficiente.
 
-* ### Paquetes hello
+* ### Paquetes Hello
 Son paquetes del tipo 1, estos se envían periódicamente en todas las interfaces con el fin de establecer y mantener relaciones de vecindad. 
 
 * ### Router
