@@ -2,3 +2,5 @@
 
 **IGRP:** Este al igual que OSPF funciona perfectamente en sistemas autónomos extensos y en la web hay una extensa discusión de cuál de los dos es mejor y más eficiente, y aunque los dos tengan sus ventajas y desventajas hay algo que los diferencia bastante, el IGRP es propiedad de cisco por lo que se restringe mucho más su uso, a diferencia de OSPF que es más open source.
 
+
+[👈 **Atrás**](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Ejemplo-de-implementaci%C3%B3n-para-cada-algoritmo) &nbsp; &nbsp; &nbsp; [**Adelante (Ejemplo Packet Tracer)** 👉 ](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/tree/master/Packet%20tracer%20examples)
