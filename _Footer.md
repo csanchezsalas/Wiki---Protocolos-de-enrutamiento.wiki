@@ -1,1 +1,0 @@
-[👈 **Atrás**](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Marco-contextual) &nbsp; &nbsp; &nbsp; &nbsp; [**Adelante** 👉](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Vocabulario-auxiliar-(marco-contextual))
