@@ -3,7 +3,7 @@
 
 ### OSPF:
 * Link State
-* Métrica: Costo compuesto de cada router destino (100,000,000/interface speed)
+* Métrica: Costo compuesto de cada router destino (100,000,000/ velocidad de la _interface_)
 * Cuenta de saltos (Hop Count): Ninguna (Solo limitado por calidad de red)
 * Longitud variable de máscaras subnet.
 * Balance de carga por medio de 4 [Equal Cost Paths](https://www.techrepublic.com/article/how-to-configure-equal-cost-multi-path-in-ospf/)
