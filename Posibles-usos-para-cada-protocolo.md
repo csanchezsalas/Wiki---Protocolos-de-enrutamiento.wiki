@@ -1,6 +1,6 @@
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg9cLHTZkVoamGRTGQsDSGLMdntiu4TujOYdPqGQgno6OG32QI)
 
-**OSPF:** Consiste en un protocolo de enrutamiento link-state, es decir significa que los routers intercambian información con sus vecinos más cercanos. Este protocolo utiliza el algoritmo de dijkstra que ayuda a encontrar la mejor ruta entre un punto a otro, es decir, desde una fuente a un router destino. Este es usualmente utilizado en el transporte de paquetes dentro de largos sistemas autónomos, es muy conocido a nivel industrial y prácticamente todos los enrutadores de nivel empresarial lo admiten.
+**OSPF:** Al ser un protocolo autónomo y que utiliza el algoritmo de dijkstra para ser lo más eficiente posible al encontrar la ruta más corta, es usualmente utilizado en el transporte de paquetes dentro de largos sistemas autónomos, es muy conocido a nivel industrial y prácticamente todos los enrutadores de nivel empresarial lo admiten.
 
 ![](https://i0.wp.com/www.monastuce.net/wp-content/uploads/2019/04/protocole-eigrp.jpg?resize=305%2C165&ssl=1)
 
