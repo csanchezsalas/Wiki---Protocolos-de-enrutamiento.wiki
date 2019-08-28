@@ -2,3 +2,6 @@
 
 ![El protocolo OSPF trabaja por áreas.](https://wiki.onosproject.org/download/attachments/4164968/image2016-1-5%2013%3A11%3A43.png?version=1&modificationDate=1451950903825&api=v2)
 
+**IGRP:** A diferencia del protocolo anterior, IGRP funciona más como un árbol donde puede realizar hasta 255 saltos de router, este protocolo es capaz de distinguir entre los diferentes tipos de medios de conexión y los costes asociados a cada uno de ellos y siempre intenta buscar el camino que signifique el menor costo.
+
+![Trabaja por vecinos](https://www.cisco.com/c/dam/en/us/support/docs/ip/enhanced-interior-gateway-routing-protocol-eigrp/13677-19a.gif)
