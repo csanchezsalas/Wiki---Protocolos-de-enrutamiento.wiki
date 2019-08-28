@@ -24,3 +24,5 @@ El desarrollo de esta Wiki comprende una definición general sobre protocolos de
 **Christian Sánchez Salas** 
 
 [![alt text](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/blob/master/GitHub-Mark-32px.png)](https://github.com/csanchezsalas) [![alt text](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/blob/master/ga%20linkedin%20ico.png)](https://www.linkedin.com/in/csanchezsalas/)
+
+[**Adelante** 👉 ](https://github.com/csanchezsalas/Wiki---Protocolos-de-enrutamiento/wiki/Vocabulario-auxiliar-(marco-contextual))
